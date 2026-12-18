@@ -3,12 +3,12 @@
   "apps": [
     {
       "id": "app-1",
-      "name": "القرآن الكريم للهاتف",
-      "summary": "تطبيق خفيف وسهل للاستماع وقراءة القرآن الكريم بدون إنترنت",
+      "name": "ريموكس تي في",
+      "summary": "تطبيق خفيف وسهل لتحكم بشاشة",
       "icon": "apps/app-1/icon.png",
       "banner": "apps/app-1/banner.jpg",
       "details": "apps/app-1/details.txt",
-      "download": "https://github.com/ahmed-remox/Quran-Alkarim-TV/releases/download/v1.0/app.apk",
+      "download": "https://github.com/ahmed-remox/Quran-Alkarim-TV/releases/download/1.0/Remox_TV.apk",
       "sha256": "",
       "featured": true,
       "order": 1,
