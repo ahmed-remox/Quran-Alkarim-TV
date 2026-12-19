@@ -1,20 +1,7 @@
 {
-  "version": 6,
-  "updatedAt": "2026-12-19T14:35:15.929Z",
+  "version": 7,
+  "updatedAt": "2026-12-19T14:46:27.029Z",
   "apps": [
-    {
-      "id": "app-1",
-      "name": "ريموكس تي في",
-      "summary": "تطبيق خفيف وسهل لتحكم بشاشة",
-      "icon": "apps/app-1/icon.png",
-      "banner": "apps/app-1/banner.jpg",
-      "details": "apps/app-1/details.txt",
-      "download": "https://github.com/ahmed-remox/Quran-Alkarim-TV/releases/download/1.0/Remox_TV.apk",
-      "sha256": "",
-      "featured": true,
-      "order": 1,
-      "visible": true
-    },
     "remox-remote"
   ]
 }
