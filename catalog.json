@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updatedAt": "2026-12-19T14:09:41.017Z",
+  "version": 3,
+  "updatedAt": "2026-12-19T14:19:53.638Z",
   "apps": [
     {
       "id": "app-1",
@@ -13,7 +13,7 @@
       "sha256": "",
       "featured": true,
       "order": 1,
-      "visible": true
+      "visible": false
     },
     "remox-remote"
   ]
