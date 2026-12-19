@@ -1,0 +1,13 @@
+{
+  "id": "remox-remote",
+  "name": "Remox Remote",
+  "summary": "تطبيق رائع وقوي جدا",
+  "icon": "icon.png",
+  "banner": "banner.png",
+  "details": "details.txt",
+  "download": "remox-remote.apk",
+  "sha256": "eb41d13b224fdefc06792fd42c8b535fb2e9e9dd19369d4e80d4a9f0aa00a6f8",
+  "featured": true,
+  "order": 2,
+  "visible": true
+}
