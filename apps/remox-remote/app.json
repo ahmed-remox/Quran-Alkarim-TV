@@ -1,0 +1,13 @@
+{
+  "id": "remox-remote",
+  "name": "Remox Remote",
+  "summary": "ريموت ذكي، لوحة لمس، وإدارة ملفات.. كل تحكّم شاشتك في هاتفك",
+  "icon": "icon.png",
+  "banner": "banner.jpg",
+  "details": "details.txt",
+  "download": "remox-remote.apk",
+  "sha256": "eb41d13b224fdefc06792fd42c8b535fb2e9e9dd19369d4e80d4a9f0aa00a6f8",
+  "featured": true,
+  "order": 1,
+  "visible": true
+}
