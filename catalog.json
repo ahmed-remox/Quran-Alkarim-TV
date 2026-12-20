@@ -1,8 +1,7 @@
 {
-  "version": 15,
-  "updatedAt": "2026-12-19T16:01:31.678Z",
+  "version": 16,
+  "updatedAt": "2026-12-20T02:23:41.469Z",
   "apps": [
-    "remox-tv",
-    "remox-remote"
+    "remox-tv"
   ]
 }
