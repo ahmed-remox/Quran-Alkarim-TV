@@ -1,0 +1,13 @@
+{
+  "id": "app-1",
+  "name": "القران الكريم",
+  "summary": "",
+  "icon": "",
+  "banner": "",
+  "details": "details.txt",
+  "download": "app-1.apk",
+  "sha256": "64b3e0fe9e8e300b213d881d366d2607beccc999a2e728a6a45a6e9c83bbf4a7",
+  "featured": true,
+  "order": 1,
+  "visible": true
+}
