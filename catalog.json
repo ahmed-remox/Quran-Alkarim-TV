@@ -1,5 +1,7 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-20T02:23:53.460Z",
-  "apps": []
+  "version": 18,
+  "updatedAt": "2026-12-26T15:26:58.454Z",
+  "apps": [
+    "app-1"
+  ]
 }
