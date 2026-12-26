@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>القرآن الكريم للتلفاز — مجاني وبدون إعلانات أبداً</title>
+  <meta name="description" content="تطبيق القرآن الكريم للشاشات الذكية والتلفاز — أكثر من 170 قارئاً وبمختلف الروايات، مجاني بالكامل وبدون إعلانات أبداً. شاركه ليكون صدقةً جاريةً في ميزان حسناتنا وحسنات كل من ساهم في نشره." />
+
+  <!-- وسوم المعاينة (Open Graph) لإظهار أيقونة التطبيق والوصف تلقائياً في واتساب وتلغرام وفيسبوك -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:site_name" content="القرآن الكريم للتلفاز" />
+  <meta property="og:title" content="۞ تطبيق القرآن الكريم للتلفاز — مجاني وبدون إعلانات أبداً ۞" />
+  <meta property="og:description" content="استمع للقرآن الكريم على شاشتك بصوت أكثر من 170 قارئاً وبمختلف الروايات بدون أي إعلانات. شاركه مع أهلك وأحبابك ليكون صدقةً جاريةً في ميزان حسناتنا جميعاً." />
+  <meta property="og:url" content="https://ahmed-remox.github.io/Quran-Alkarim-TV/" />
+  <meta property="og:image" content="https://ahmed-remox.github.io/Quran-Alkarim-TV/app-icon.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="أيقونة تطبيق القرآن الكريم للتلفاز" />
+
+  <!-- Twitter / X Preview -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="تطبيق القرآن الكريم للتلفاز — مجاني وبدون إعلانات أبداً" />
+  <meta name="twitter:description" content="أكثر من 170 قارئاً للشاشات الذكية والتلفاز بدون إعلانات. صدقة جارية — الدالّ على الخير كفاعله." />
+  <meta name="twitter:image" content="https://ahmed-remox.github.io/Quran-Alkarim-TV/app-icon.png" />
+
+  <link rel="icon" type="image/png" href="app-icon.png" />
+  <meta name="theme-color" content="#1B0707" />
+
+  <style>
+    :root {
+      --bg-dark: #090505;
+      --bg-card: #190808;
+      --bg-card-soft: #260B0B;
+      --gold: #D4AF37;
+      --gold-bright: #FFD700;
+      --gold-text: #F5E1A4;
+      --muted: #CBB692;
+      --border: #6E5425;
+      --whatsapp: #1F9D55;
+      --whatsapp-hover: #25B362;
+      --telegram: #229ED9;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", Tahoma, Arial, system-ui, -apple-system, sans-serif;
+      color: var(--gold-text);
+      background:
+        radial-gradient(circle at 50% 0%, #3A0E0E 0%, #150606 48%, var(--bg-dark) 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px 14px 32px;
+      line-height: 1.65;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 470px;
+      background: linear-gradient(180deg, rgba(46, 12, 12, 0.94) 0%, rgba(20, 7, 7, 0.97) 100%);
+      border: 1.6px solid var(--gold);
+      border-radius: 20px;
+      padding: 24px 20px 22px;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
+      text-align: center;
+      position: relative;
+    }
+
+    .ornament {
+      color: var(--gold);
+      font-size: 16px;
+      letter-spacing: 6px;
+      opacity: 0.85;
+      margin-bottom: 10px;
+    }
+
+    .app-icon-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 14px;
+      border-radius: 22px;
+      padding: 3px;
+      background: linear-gradient(135deg, var(--gold-bright), #7A5C22);
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.25);
+    }
+
+    .app-icon {
+      width: 100%;
+      height: 100%;
+      border-radius: 19px;
+      object-fit: cover;
+      display: block;
+      background: #1A0807;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--gold-bright);
+    }
+
+    .subtitle {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 7px;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(212, 175, 55, 0.13);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      color: var(--gold-text);
+    }
+
+    .hadith-box {
+      background: rgba(10, 4, 4, 0.52);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      border-radius: 14px;
+      padding: 14px 14px;
+      margin-bottom: 18px;
+    }
+
+    .hadith-title {
+      color: var(--gold-bright);
+      font-size: 15.5px;
+      font-weight: 800;
+      margin-bottom: 5px;
+    }
+
+    .hadith-body {
+      margin: 0;
+      font-size: 13.5px;
+      color: #EFE1C1;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      width: 100%;
+      border: 1.2px solid var(--border);
+      border-radius: 13px;
+      padding: 13px 16px;
+      font-size: 15px;
+      font-weight: 800;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      text-decoration: none;
+      transition: transform 0.12s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-whatsapp {
+      background: linear-gradient(135deg, #25B362, #188246);
+      border-color: #46D483;
+      color: #FFFFFF;
+      box-shadow: 0 6px 18px rgba(31, 157, 85, 0.3);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #E6C15A, #B58B28);
+      border-color: var(--gold-bright);
+      color: #1A0B05;
+      box-shadow: 0 6px 18px rgba(212, 175, 55, 0.25);
+    }
+
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+    }
+
+    .btn-dark {
+      background: var(--bg-card-soft);
+      border-color: var(--border);
+      color: var(--gold-text);
+      font-size: 13.5px;
+      padding: 11px 10px;
+    }
+
+    .btn-dark:hover {
+      border-color: var(--gold-bright);
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.5), transparent);
+      margin: 16px 0;
+    }
+
+    .download-box {
+      background: rgba(255, 215, 0, 0.05);
+      border: 1px dashed rgba(212, 175, 55, 0.45);
+      border-radius: 14px;
+      padding: 14px;
+    }
+
+    .download-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--gold-text);
+      margin: 0 0 10px;
+    }
+
+    .btn-download {
+      background: #3D0C0C;
+      border-color: var(--gold);
+      color: var(--gold-bright);
+      font-size: 14.5px;
+      padding: 12px 16px;
+    }
+
+    .tv-tip {
+      margin: 9px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .footer {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #A7906A;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(18px);
+      background: #230B0A;
+      border: 1.5px solid var(--gold-bright);
+      color: var(--gold-bright);
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 50;
+      white-space: nowrap;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    svg.ico {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="ornament">۞  بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ  ۞</div>
+
+    <div class="app-icon-wrap">
+      <img src="app-icon.png" alt="تطبيق القرآن الكريم للتلفاز" class="app-icon" />
+    </div>
+
+    <h1>القرآن الكريم للتلفاز</h1>
+    <p class="subtitle">تطبيق مخصّص للشاشات الذكية والتلفاز — بواجهة سهلة ومريحة للريموت</p>
+
+    <div class="badges">
+      <span class="badge">بدون إعلانات أبداً</span>
+      <span class="badge">مجاني 100%</span>
+      <span class="badge">أكثر من 170 قارئاً</span>
+    </div>
+
+    <div class="hadith-box">
+      <div class="hadith-title">«الدالّ على الخير كفاعله»</div>
+      <p class="hadith-body">
+        شارك التطبيق مع أهلك وأحبابك؛ نسأل الله أن يجعله صدقةً جاريةً في ميزان حسناتنا وحسنات كل من ساهم في نشره.
+      </p>
+    </div>
+
+    <div class="actions">
+      <!-- مشاركة مباشرة عبر واتساب -->
+      <button type="button" class="btn btn-whatsapp" id="btnWhatsapp">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.94.55 3.76 1.51 5.3L2 22l4.86-1.47A9.97 9.97 0 0 0 12.03 22C17.56 22 22 17.52 22 12S17.56 2 12.03 2zm5.82 14.12c-.24.68-1.4 1.3-1.93 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.93-4.37-.14-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.2 0 .39.01.56.02.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.31.38-.44.51-.14.14-.3.3-.13.59.17.29.75 1.24 1.62 2.01 1.11.99 2.05 1.3 2.34 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+        <span>مشاركة عبر واتساب</span>
+      </button>
+
+      <!-- نسخ رسالة الدعوة والرابط -->
+      <button type="button" class="btn btn-gold" id="btnCopy">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/></svg>
+        <span>نسخ رسالة الدعوة والرابط</span>
+      </button>
+
+      <!-- تلغرام + مشاركة عبر أي تطبيق -->
+      <div class="btn-row">
+        <button type="button" class="btn btn-dark" id="btnTelegram">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          <span>تلغرام</span>
+        </button>
+
+        <button type="button" class="btn btn-dark" id="btnNativeShare">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92s2.92-1.31 2.92-2.92-1.31-2.92-2.92-2.92z"/></svg>
+          <span>مشاركة أخرى</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- قسم التحميل لمن وصله الرابط -->
+    <div class="download-box">
+      <p class="download-title">هل وصلك الرابط وتريد تثبيت التطبيق على تلفازك؟</p>
+      <a href="https://github.com/ahmed-remox/Quran-Alkarim-TV/releases" id="btnDownloadApp" class="btn btn-download" rel="noopener">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+        <span id="downloadBtnLabel">تحميل التطبيق للتلفاز (APK)</span>
+      </a>
+      <p class="tv-tip">مخصّص لشاشات Android TV، كما يعمل على أجهزة الأندرويد.</p>
+    </div>
+
+    <div class="footer">
+      هذا التطبيق صدقة جارية عن المطور ووالديه وإخوانه — ولا تنسونا من دعائكم
+    </div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // ============================================================
+      // رابط تحميل تطبيق القرآن الكريم (ضعه هنا عند نشر النسخة النهائية
+      // أو رابط Google Play مستقبلاً؛ وإن تركته فارغاً سيفتح صفحة الإصدارات تلقائياً)
+      // ============================================================
+      const APP_DOWNLOAD_URL = "";
+
+      const SHARE_PAGE_URL = "https://ahmed-remox.github.io/Quran-Alkarim-TV/";
+      const SHARE_MESSAGE =
+        "۞ تطبيق القرآن الكريم للتلفاز والشاشات الذكية ۞\n" +
+        "استمع للقرآن الكريم بصوت أكثر من 170 قارئاً وبمختلف الروايات، بواجهة سهلة للريموت وبدون إعلانات أبداً.\n\n" +
+        "شاركه مع أهلك وأحبابك؛ فالدالّ على الخير كفاعله، نسأل الله أن يجعله صدقةً جاريةً في ميزان حسناتنا وحسنات كل من ساهم في نشره 🤍\n\n" +
+        "🔗 رابط التطبيق:\n" + SHARE_PAGE_URL;
+
+      const btnDownload = document.getElementById("btnDownloadApp");
+      if (APP_DOWNLOAD_URL.trim()) {
+        btnDownload.href = APP_DOWNLOAD_URL.trim();
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const t = document.getElementById("toast");
+        t.textContent = msg;
+        t.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          t.classList.remove("show");
+        }, 2600);
+      }
+
+      function copyInvitation() {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(SHARE_MESSAGE).then(function () {
+            showToast("تم نسخ رسالة الدعوة والرابط ✓");
+          }).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      }
+
+      function fallbackCopy() {
+        const ta = document.createElement("textarea");
+        ta.value = SHARE_MESSAGE;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand("copy");
+          showToast("تم نسخ رسالة الدعوة والرابط ✓");
+        } catch (_) {
+          showToast("تعذّر النسخ التلقائي — يمكنك نسخ الرابط من شريط العنوان");
+        }
+        document.body.removeChild(ta);
+      }
+
+      document.getElementById("btnWhatsapp").addEventListener("click", function () {
+        const url = "https://wa.me/?text=" + encodeURIComponent(SHARE_MESSAGE);
+        window.open(url, "_blank", "noopener");
+      });
+
+      document.getElementById("btnTelegram").addEventListener("click", function () {
+        const textOnly =
+          "۞ تطبيق القرآن الكريم للتلفاز والشاشات الذكية ۞\n" +
+          "أكثر من 170 قارئاً وبمختلف الروايات — مجاني وبدون إعلانات أبداً.\n" +
+          "شاركه مع أهلك وأحبابك ليكون صدقةً جاريةً في ميزان حسناتنا وحسنات كل من ساهم في نشره 🤍";
+        const url = "https://t.me/share/url?url=" + encodeURIComponent(SHARE_PAGE_URL) + "&text=" + encodeURIComponent(textOnly);
+        window.open(url, "_blank", "noopener");
+      });
+
+      document.getElementById("btnCopy").addEventListener("click", copyInvitation);
+
+      document.getElementById("btnNativeShare").addEventListener("click", function () {
+        if (navigator.share) {
+          navigator.share({
+            title: "تطبيق القرآن الكريم للتلفاز",
+            text: SHARE_MESSAGE,
+            url: SHARE_PAGE_URL
+          }).catch(function () {});
+        } else {
+          copyInvitation();
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
